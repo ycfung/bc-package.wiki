@@ -1,6 +1,6 @@
 Welcome to the bc-package wiki!
 
-包裹有以下状态： 
+包裹有以下状态：  
 `history_accept` 历史接收的订单  
 `ongoing` 当前接收的订单（包括已接单和已取货）  
 
